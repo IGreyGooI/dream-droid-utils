@@ -1,0 +1,14 @@
+[package]
+name = "dream-droid-utils"
+version = "0.1.0"
+edition = "2021"
+description = "Utility functions for dream-droid projects"
+license = "MIT"
+authors = ["IgreygooI"]
+repository = "https://github.com/igreygooi/dream-droid-utils"
+
+[dependencies]
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter"] }
+get_dir = "0.5"
+dirs = "6.0"
